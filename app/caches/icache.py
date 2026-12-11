@@ -1,3 +1,5 @@
+"""Абстрактный интерфейс кэша (принцип инверсии зависимостей)."""
+
 from abc import ABC, abstractmethod
 from typing import Any, Optional
 
@@ -11,8 +13,8 @@ class ICache(ABC):
 
     @abstractmethod
     def set(self, key: str, value: Any) -> None:
-        pass
+        """Сохранить значение по ключу."""
 
     @abstractmethod
     def remove(self, key: str) -> None:
-        pass
+        """Удалить ключ (без ошибки, если его нет)."""

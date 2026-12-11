@@ -1,0 +1,78 @@
+===== pylint app main.py tests (exit 20) =====
+************* Module app.cache_manager
+app\cache_manager.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+app\cache_manager.py:12:4: C0116: Missing function or method docstring (missing-function-docstring)
+app\cache_manager.py:20:4: C0116: Missing function or method docstring (missing-function-docstring)
+app\cache_manager.py:24:4: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.caches.disk_cache
+app\caches\disk_cache.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+************* Module app.caches.distributed_cache
+app\caches\distributed_cache.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+************* Module app.caches.icache
+app\caches\icache.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+app\caches\icache.py:13:4: C0116: Missing function or method docstring (missing-function-docstring)
+app\caches\icache.py:17:4: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module app.caches.memory_cache
+app\caches\memory_cache.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+app\caches\memory_cache.py:6:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module app.caches.redis_cache
+app\caches\redis_cache.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+************* Module main
+main.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+main.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module tests.test_cache_manager
+tests\test_cache_manager.py:11:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_cache_manager.py:21:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_cache_manager.py:33:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_cache_manager.py:47:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_cache_manager.py:56:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_cache_manager.py:57:4: C0415: Import outside toplevel (logging) (import-outside-toplevel)
+tests\test_cache_manager.py:56:33: W0613: Unused argument 'tmp_path' (unused-argument)
+************* Module tests.test_ttl_cache
+tests\test_ttl_cache.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_ttl_cache.py:16:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_ttl_cache.py:23:0: C0116: Missing function or method docstring (missing-function-docstring)
+tests\test_ttl_cache.py:30:0: C0116: Missing function or method docstring (missing-function-docstring)
+
+----------------------------------------------------------------------
+Your code has been rated at 8.94/10 -- below fail-under threshold (10)
+
+C:\Users\kalla\AppData\Local\Programs\Python\Python314\Lib\site-packages\pylint\__init__.py:34: ReporterWarning: Both NO_COLOR and FORCE_COLOR are set! (disabling colors)
+  PylintRun(argv or sys.argv[1:])
+
+===== flake8 . --max-line-length=100 (exit 0) =====
+
+
+===== mypy app main.py (exit 1) =====
+app\caches\redis_cache.py:11: error: Need type annotation for "items" (hint: "items: dict[<type>, <type>] = ...")  [var-annotated]
+app\caches\distributed_cache.py:10: error: Need type annotation for "nodes"  [var-annotated]
+Found 2 errors in 2 files (checked 11 source files)
+
+===== bandit -r app main.py (exit 0) =====
+Run started:2026-12-11 09:10:02.801286+00:00
+
+Test results:
+	No issues identified.
+
+Code scanned:
+	Total lines of code: 177
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+Files skipped (0):
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.14.7

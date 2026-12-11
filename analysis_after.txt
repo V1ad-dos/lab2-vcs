@@ -1,0 +1,41 @@
+===== pylint app main.py tests (exit 0) =====
+-------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 8.94/10, +1.06)
+
+C:\Users\kalla\AppData\Local\Programs\Python\Python314\Lib\site-packages\pylint\__init__.py:34: ReporterWarning: Both NO_COLOR and FORCE_COLOR are set! (disabling colors)
+  PylintRun(argv or sys.argv[1:])
+
+===== flake8 . --max-line-length=100 (exit 0) =====
+
+
+===== mypy app main.py (exit 0) =====
+Success: no issues found in 13 source files
+
+===== bandit -r app main.py (exit 0) =====
+Run started:2026-12-11 09:10:20.337890+00:00
+
+Test results:
+	No issues identified.
+
+Code scanned:
+	Total lines of code: 356
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+Files skipped (0):
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.14.7

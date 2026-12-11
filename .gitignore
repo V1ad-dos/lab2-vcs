@@ -6,3 +6,8 @@ venv/
 *.log
 *.docx
 report_assets/
+logs/
+artifacts/
+.mypy_cache/
+bandit_report.json
+pylint_report.txt
